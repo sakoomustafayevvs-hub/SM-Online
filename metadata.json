@@ -1,0 +1,6 @@
+{
+  "name": "SM Online",
+  "description": "WhatsApp stilində 6 rəqəmli xüsusi kodla dost əlavə etməli mesajlaşma tətbiqi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

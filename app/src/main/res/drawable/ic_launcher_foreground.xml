@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Chat bubble icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24C38.5,24 26,34.7 26,48c0,4.8 1.6,9.3 4.4,13.2L27,76l15.5-5.1c3.5,1.9 7.4,3.1 11.5,3.1 15.5,0 28-10.7 28-24S69.5,24 54,24z" />
+    <!-- Inner SM styling or green accent element -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M48,40h12c2.2,0 4,1.8 4,4s-1.8,4-4,4h-8v4h8c2.2,0 4,1.8 4,4s-1.8,4-4,4H48c-2.2,0-4-1.8-4-4s1.8-4 4-4h8v-4h-8c-2.2,0-4-1.8-4-4S45.8,40 48,40z" />
+</vector>
